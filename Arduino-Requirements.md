@@ -4,6 +4,22 @@ For those buying brand new kits (all of the items below), it will run around $70
   
 If you find any of these items out of stock on Digikey, send me a note on Slack, and I will suggest a replacement item wherever possible.   
 
+**IMPORTANT NOTE! MAKE SURE TO PAY ATTENTION TO QUANTITIES!**  
+For example, if the listing is:
+(1) Foo (or foo compatible)
+
+then we are asking you to buy one (1) foo.
+
+Or, for instance, if the listing is
+
+(15) Foobar Widgets
+
+then we are asking you to buy fifteen (15) widgets.  
+
+You are responsible for keeping track of quantities.
+
+**_(The entries to watch out for on the list: resistors, LEDs, and tactile switches.)_**  
+
 ***
 
   
