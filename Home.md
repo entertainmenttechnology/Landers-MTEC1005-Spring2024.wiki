@@ -11,7 +11,7 @@ Here are [some extra resources](https://github.com/entertainmenttechnology/Lande
 Here's [our Slack channel](https://mtec1005-sp2024.slack.com).   This will be my primary method of communication this semester.  
 [(You can join our Slack channel by clicking this link.)](https://join.slack.com/t/slack-nk08823/shared_invite/zt-2ba61hxyd-3KNXRkif9XJkvC3ljlUWag)  
 
-For office hours with your professor, schedule via [Calendly](https://calendly.com/slanders-citytech).  
+For office hours with your professor, schedule via [Calendly](https://calendly.com/slanders-citytech/office-hours-spring2024).  
 
 Lab assignments and class notes will be posted as the semester progresses.  
 
