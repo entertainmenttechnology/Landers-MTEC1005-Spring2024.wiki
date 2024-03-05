@@ -4,3 +4,4 @@
 [Session 03 - Making Light (02/13/2024)](https://drive.google.com/file/d/1nWPB13GW3s-7CYk-_rIClIrT3fKr8Z1a/view?usp=sharing)  
 [Session 04 - Using Digital Input With A Pushbutton (02/20/2024)](https://drive.google.com/file/d/1JyQCfjxm7oW6HMCO5SZTFO_XJujcjtB2/view?usp=sharing)  
 [Session 05 - Analog Outputs / Pulse Width Modulation (02/27/2024)](https://drive.google.com/file/d/1B6cj2PlidAtoXxC9Reg2cOgn3hqbJE-I/view?usp=sharing)  
+[Session 06 - Analog Inputs & Variable Resistance / Potentiometer and Photocell (03/05/2024)](https://drive.google.com/file/d/1hKUBxZipcp1Wv0fB6ANRGzEx8R1DVxaN/view?usp=sharing)  
