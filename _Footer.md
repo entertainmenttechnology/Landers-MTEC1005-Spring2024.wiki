@@ -5,3 +5,4 @@
 [Session 04 - Using Digital Input With A Pushbutton (02/20/2024)](https://drive.google.com/file/d/1JyQCfjxm7oW6HMCO5SZTFO_XJujcjtB2/view?usp=sharing)  
 [Session 05 - Analog Outputs / Pulse Width Modulation (02/27/2024)](https://drive.google.com/file/d/1B6cj2PlidAtoXxC9Reg2cOgn3hqbJE-I/view?usp=sharing)  
 [Session 06 - Analog Inputs & Variable Resistance / Potentiometer and Photocell (03/05/2024)](https://drive.google.com/file/d/1hKUBxZipcp1Wv0fB6ANRGzEx8R1DVxaN/view?usp=sharing)  
+[Session 07 - Analog Output with Piezo (03/12/2024)](https://drive.google.com/file/d/1N6YL8gecPHyehe05TpDY4p82XUyOS3Kk/view?usp=sharing)  
