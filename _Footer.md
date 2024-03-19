@@ -6,3 +6,4 @@
 [Session 05 - Analog Outputs / Pulse Width Modulation (02/27/2024)](https://drive.google.com/file/d/1B6cj2PlidAtoXxC9Reg2cOgn3hqbJE-I/view?usp=sharing)  
 [Session 06 - Analog Inputs & Variable Resistance / Potentiometer and Photocell (03/05/2024)](https://drive.google.com/file/d/1hKUBxZipcp1Wv0fB6ANRGzEx8R1DVxaN/view?usp=sharing)  
 [Session 07 - Analog Output with Piezo (03/12/2024)](https://drive.google.com/file/d/1N6YL8gecPHyehe05TpDY4p82XUyOS3Kk/view?usp=sharing)  
+[Session 08 - Making Moves / Servo Motor Control) (03/19/2024)](https://drive.google.com/file/d/1GSgjf6AnvOMZ7-C3vna-qApyWDhHR6F3/view?usp=sharing)  
