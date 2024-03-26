@@ -9,4 +9,4 @@
 [Session 08 - Making Moves / Servo Motor Control) (03/19/2024)](https://drive.google.com/file/d/1GSgjf6AnvOMZ7-C3vna-qApyWDhHR6F3/view?usp=sharing)  
 [Session 09 - Making Moves (continued) (03/26/2024)](https://drive.google.com/file/d/1ueJ55eGk5YS09_0OJfg7ShYAcXXiI-kh/view?usp=sharing)  
 
-[FINAL PROJECT WALKTHROUGH](https://drive.google.com/file/d/1IvxL5nPb9TVKAA5V6c6ZaP6zuRo3W-2g/view?usp=sharing)  
+[FINAL PROJECT WALKTHROUGH](https://docs.google.com/presentation/d/1KSYldrEMVjhsSws460hQD4dkl4kNN_QU/edit?usp=sharing&ouid=106099947574964920414&rtpof=true&sd=true)  
