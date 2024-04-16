@@ -10,5 +10,6 @@
 [Session 09 - Making Moves (continued) (03/26/2024)](https://drive.google.com/file/d/1ueJ55eGk5YS09_0OJfg7ShYAcXXiI-kh/view?usp=sharing)  
 [Session 10 - An Electronics Primer, Part 2 (04/02/2024)](https://drive.google.com/file/d/17AF2wQs5HaPGZn70IYgapPQUAMKbNPu0/view?usp=sharing)  
 [Session 11 - Towards the Final Project (04/09/2024)](https://drive.google.com/file/d/1Yx59CuTRTRIc_Ol5PtL-IpwV-y2oCkd5/view?usp=sharing)  
+[Session 12 - Cardboard Fabrication (04/15/2024)](https://drive.google.com/file/d/1eKADS382Qt96FQs3gpnqyw3-9mBMKzI4/view?usp=sharing)  
 
 [FINAL PROJECT WALKTHROUGH](https://docs.google.com/presentation/d/1KSYldrEMVjhsSws460hQD4dkl4kNN_QU/edit?usp=sharing&ouid=106099947574964920414&rtpof=true&sd=true)  
