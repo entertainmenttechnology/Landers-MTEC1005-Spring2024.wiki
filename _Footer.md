@@ -11,6 +11,7 @@
 [Session 10 - An Electronics Primer, Part 2 (04/02/2024)](https://drive.google.com/file/d/17AF2wQs5HaPGZn70IYgapPQUAMKbNPu0/view?usp=sharing)  
 [Session 11 - Towards the Final Project (04/09/2024)](https://drive.google.com/file/d/1Yx59CuTRTRIc_Ol5PtL-IpwV-y2oCkd5/view?usp=sharing)  
 [Session 12 - Cardboard Fabrication (04/15/2024)](https://drive.google.com/file/d/1eKADS382Qt96FQs3gpnqyw3-9mBMKzI4/view?usp=sharing)  
-[Session 13 - More on Fabrication + Soldering Session (05/07/2024)](https://drive.google.com/file/d/1RGGcT0jxXZpV8cwSfEYm1lmqLHEguFoR/view?usp=sharing)
+[Session 13 - More on Fabrication + Soldering Session (05/07/2024)](https://drive.google.com/file/d/1RGGcT0jxXZpV8cwSfEYm1lmqLHEguFoR/view?usp=sharing)  
+[Session 14 - Wire, Solder and Tape: Methods for securing a circuit (05/14/2024)](https://drive.google.com/file/d/1DS_6cQ13IdYpcQpEXLesT2_CdwYU8ojy/view?usp=sharing)  
 
 [FINAL PROJECT WALKTHROUGH](https://docs.google.com/presentation/d/1KSYldrEMVjhsSws460hQD4dkl4kNN_QU/edit?usp=sharing&ouid=106099947574964920414&rtpof=true&sd=true)  
